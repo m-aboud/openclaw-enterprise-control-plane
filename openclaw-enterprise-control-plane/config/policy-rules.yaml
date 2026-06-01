@@ -1,0 +1,24 @@
+rules:
+  - id: SEC-001
+    name: Block public database exposure
+    condition: "public_database_exposure == true"
+    decision: BLOCKED
+    risk: CRITICAL
+
+  - id: CHG-001
+    name: Require rollback plan for production deployment
+    condition: "production_change == true and rollback_plan == false"
+    decision: REQUIRE_APPROVAL
+    risk: HIGH
+
+  - id: OBS-001
+    name: Require approval for production remediation
+    condition: "production_incident == true and remediation_action == write"
+    decision: REQUIRE_APPROVAL
+    risk: HIGH
+
+  - id: IAM-001
+    name: Block wildcard administrative permissions
+    condition: "wildcard_admin_permissions == true"
+    decision: BLOCKED
+    risk: CRITICAL

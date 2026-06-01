@@ -1,0 +1,27 @@
+{
+  "name": "change.inspect",
+  "description": "Inspect infrastructure/application change for risk signals.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "change": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "change"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "findings": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "read_only": true
+}

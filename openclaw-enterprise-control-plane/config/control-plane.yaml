@@ -1,0 +1,26 @@
+control_plane:
+  name: openclaw-enterprise-control-plane
+  mode: demo
+  default_decision: require_approval
+  audit_enabled: true
+
+agents:
+  planner:
+    enabled: true
+  security:
+    enabled: true
+  compliance:
+    enabled: true
+  observability:
+    enabled: true
+  deployment:
+    enabled: true
+  risk:
+    enabled: true
+  executor:
+    enabled: true
+
+tool_policy:
+  read_only_tools_auto_approved: true
+  write_tools_require_approval: true
+  destructive_tools_blocked: true

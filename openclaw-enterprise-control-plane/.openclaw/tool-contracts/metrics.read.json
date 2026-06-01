@@ -1,0 +1,24 @@
+{
+  "name": "metrics.read",
+  "description": "Read service or database telemetry from a monitoring source.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "target": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "target"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string"
+      }
+    }
+  },
+  "read_only": true
+}

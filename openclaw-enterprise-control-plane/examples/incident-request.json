@@ -1,0 +1,4 @@
+{
+  "description": "Production incident: API latency increased from 120ms to 4.2s after deployment and database appears degraded.",
+  "environment": "production"
+}

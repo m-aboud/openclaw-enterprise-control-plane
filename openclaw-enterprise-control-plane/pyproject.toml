@@ -1,0 +1,24 @@
+[project]
+name = "openclaw-enterprise-control-plane"
+version = "0.1.0"
+description = "OpenClaw-ready enterprise AI control plane for governed multi-agent operations."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Mohammad Abood" }
+]
+license = { text = "MIT" }
+keywords = ["openclaw", "mcp", "agentic-ai", "multi-agent", "control-plane", "devsecops", "ai-governance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "ruff>=0.5.0"]
+
+[project.scripts]
+openclaw-control-plane = "openclaw_enterprise_control_plane.cli:main"

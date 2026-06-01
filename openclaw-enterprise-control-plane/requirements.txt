@@ -1,0 +1,4 @@
+# No runtime dependencies required for the demo.
+# Optional development tools:
+# pytest
+# ruff
